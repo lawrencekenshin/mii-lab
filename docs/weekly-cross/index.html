@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-tf="w">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0c12">
+<title>8/21 Weekly Cross · live</title>
+<meta name="description" content="US mid, large and mega caps whose weekly 8 average just crossed their 21, the ones set to cross at the next weekly close, and how far each name is from crossing. Rebuilt after each close.">
+<link rel="icon" href="favicon.svg?v=f0d424d9" type="image/svg+xml">
+<link rel="stylesheet" href="css/cross.css?v=f0d424d9">
+</head>
+<body class="pubpage">
+<a class="skip" href="#view">Skip to the board</a>
+<header class="sitehdr">
+  <div class="topbar">
+    <a class="brand" href="../">MII Lab</a>
+    <nav class="tabs" aria-label="Live dashboards">
+      <a class="tab" href="../live/"><span class="t-long">Fear meter</span><span class="t-short">Fear</span></a>
+      <a class="tab" href="../breadth/"><span class="t-long">Breadth</span><span class="t-short">Breadth</span></a>
+      <a class="tab" href="../eagle-eye/"><span class="t-long">Eagle Eye Technicals</span><span class="t-short">Eagle</span></a>
+      <a class="tab" href="../flow/"><span class="t-long">Flow Dashboard</span><span class="t-short">Flow</span></a>
+      <a class="tab" href="../gex-hunt/"><span class="t-long">GEX Hunt</span><span class="t-short">Hunt</span></a>
+      <a class="tab" href="../index-flow/"><span class="t-long">Index Flow</span><span class="t-short">Index</span></a>
+      <a class="tab" href="../sector-rotation/"><span class="t-long">Sector Rotation</span><span class="t-short">Rotation</span></a>
+      <a class="tab" href="./" aria-current="page"><span class="t-long">8/21 Weekly Cross</span><span class="t-short">Weekly Cross</span></a>
+      <a class="tab" href="../"><span class="t-long">All dashboards</span><span class="t-short">All</span></a>
+    </nav>
+  </div>
+</header>
+<header class="top">
+  <a class="brand" href="#crosses" aria-label="8/21 Weekly Cross, the crosses">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect class="b-a" x="1.5" y="1.5" width="45" height="45" rx="12"/><path class="b-s" d="M7 20C17 21 28 24 41 31"/><path class="b-f" d="M7 36C18 35 26 26 41 12"/><circle class="b-c" cx="26" cy="24.4" r="4.4"/></svg>
+    <span>8/21 Weekly Cross</span>
+  </a>
+  <nav class="tabs" id="tabs" aria-label="Views">
+    <a href="#crosses" data-v="crosses">Crosses</a>
+    <a href="#table" data-v="table">All names</a>
+    <a href="#rules" data-v="rules">Rules</a>
+  </nav>
+  <p class="asof" id="asof">Loading</p>
+  <nav class="seg twin" id="twin" aria-label="Timeframe"></nav>
+  <div class="seg" id="cap" role="group" aria-label="Company size">
+    <button data-v="all" class="on" aria-pressed="true">All sizes</button>
+    <button data-v="mega" aria-pressed="false">Mega</button>
+    <button data-v="large" aria-pressed="false">Large</button>
+    <button data-v="mid" aria-pressed="false">Mid</button>
+  </div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Find a name" aria-label="Find a ticker or company" autocomplete="off" spellcheck="false">
+    <div class="sugg" id="sugg" hidden></div>
+  </div>
+</header>
+
+<main id="view"></main>
+<footer class="foot">
+  <p>Rebuilt after each US close. The averages come from daily closes, the king node from each session’s option chains. Prices are shown as % moves, and king strikes are option strikes.</p>
+</footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="panel" id="panel" role="dialog" aria-label="One name" hidden></aside>
+<div class="tip" id="tip" role="status" hidden></div>
+<script src="js/core.js?v=f0d424d9"></script>
+<script src="js/public.js?v=f0d424d9"></script>
+<script src="js/chart.js?v=f0d424d9"></script>
+<script src="js/map.js?v=f0d424d9"></script>
+<script src="js/crosses.js?v=f0d424d9"></script>
+<script src="js/name.js?v=f0d424d9"></script>
+<script src="js/app.js?v=f0d424d9"></script>
+</body>
+</html>
