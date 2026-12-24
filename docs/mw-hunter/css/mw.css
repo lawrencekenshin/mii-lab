@@ -242,10 +242,12 @@ tr[data-s] { cursor: pointer; } tr[data-s]:hover td { background: var(--card-2);
 .n-g h3 { margin: 16px 0 3px; font-size: 14.5px; } .n-g h2 + h3 { margin-top: 10px; } .n-g h2 + table { margin-top: 6px; } .n-g h2 + p { margin-top: 4px; } .n-g .king { margin-top: 10px; } .n-g section h2:not(:first-child) { margin-top: 30px; } .fine, .fix { margin-top: 12px; font-size: 13px; color: var(--ink-3); }
 .tip { position: fixed; z-index: 60; left: 0; top: 0; max-width: 340px; padding: 9px 12px; border-radius: 9px; background: #262d3f; color: var(--ink-2); font-size: 13px; line-height: 1.42; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); pointer-events: none; font-variant-numeric: tabular-nums; }
 .tip span { color: #a5b0c4; }
-@media (max-width: 1240px) {
+@media (max-width: 1439px) {
   .top { flex-wrap: wrap; } .asof { order: 3; margin-left: 0; text-align: left; } .top .seg { order: 4; margin-left: auto; } .search { order: 5; } .tabs { margin-left: auto; }
-  .hero { grid-template-columns: 1fr; } html { scroll-padding-top: 126px; }
+  html { scroll-padding-top: 126px; }
 }
+@media (min-width: 721px) and (max-width: 1439px) { .top { display: grid; grid-template-columns: 1fr auto auto; } .top > :nth-child(n+2):not(.asof) { justify-self: end; } }
+@media (max-width: 1240px) { .hero { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
   body { font-size: 14.5px; }
   .top { position: static; gap: 10px 12px; padding: 12px 16px; } html { scroll-padding-top: 12px; }
@@ -284,7 +286,8 @@ td.lk span { display: block; font-size: 12px; } .big td.n span { white-space: no
 .s-w { fill: var(--wk); } tr.undone td { opacity: .55; } tr.hot td:last-child { color: var(--wk-t); font-weight: 700; }
 @media (max-width: 720px) { .sib { order: 6; width: 100%; } }
 .m-bk { fill: var(--card); opacity: .78; } .m-px { font-size: 12px; font-weight: 600; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
-@media (min-width: 1241px) and (max-width: 1599px) { .asof { white-space: nowrap; } .asof .up, .asof .cl { display: none; } .pipe button { padding: 13px 4px 12px 14px; } .pipe span { font-size: 14px; white-space: nowrap; } }
+@media (min-width: 1440px) and (max-width: 1599px) { .asof .up, .asof .cl { display: none; } }
+@media (min-width: 1241px) and (max-width: 1599px) { .pipe button { padding: 13px 4px 12px 14px; } .pipe span { font-size: 14px; white-space: nowrap; } }
 .zd.name.sm text { font-size: 10px; }
 .skip { position: absolute; left: -999px; top: 0; } .skip:focus { left: 8px; top: 8px; padding: 6px 10px; background: var(--card-3); color: var(--ink); z-index: 40; }
 .sitehdr { position: sticky; top: 0; z-index: 31; padding: 0 var(--side); background: var(--card); border-bottom: 1px solid var(--rule); }
