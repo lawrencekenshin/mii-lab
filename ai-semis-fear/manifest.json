@@ -1,0 +1,20 @@
+{
+ "schema": 2,
+ "kind": "ai-semis-fear",
+ "generated_utc": "2026-12-24T21:47:13+00:00",
+ "state": "CLOSED",
+ "as_of": "2026-12-24",
+ "as_of_utc": "2026-12-24T21:47:13+00:00",
+ "files": {
+  "aisf.json": {
+   "sha256": "79b0000647b82350365448b965381e3d683f159ac4b5799b92165aafa334a148",
+   "bytes": 2263031,
+   "as_of": "2026-12-24"
+  },
+  "vol.json": {
+   "sha256": "a829f9bc90c0f7f907d7f0855ea50d2644a107cd5a95e2ab8a2ac3ee210ecd61",
+   "bytes": 2480721,
+   "as_of": "2026-12-24"
+  }
+ }
+}
