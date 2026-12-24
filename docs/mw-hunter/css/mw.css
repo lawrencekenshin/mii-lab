@@ -296,7 +296,7 @@ td.lk span { display: block; font-size: 12px; } .big td.n span { white-space: no
 .sitehdr .tabs .tab:hover { color: var(--ink); } .sitehdr .tabs .tab[aria-current=page] { color: var(--ink); border-bottom-color: var(--mo); }
 .sitehdr .t-short { display: none; }
 .pubpage .top { position: static; } html { scroll-padding-top: 62px !important; }
-@media (max-width: 799px) { .sitehdr .t-long { display: none; } .sitehdr .t-short { display: inline; } }
+@media (max-width: 1169px) { .sitehdr .t-long { display: none; } .sitehdr .t-short { display: inline; } }
 @media (max-width: 720px) { .sitehdr .brand { width: auto; } }
 @media (max-width: 440px) { .sitehdr .topbar { gap: 10px; } .sitehdr .tabs { gap: 0; } .sitehdr .tabs .tab { padding: 13px 6px; font-size: 13.5px; letter-spacing: -.01em; } }
 @media (max-width: 359px) { .sitehdr .topbar { gap: 8px; } .sitehdr .brand { font-size: 12px; } .sitehdr .tabs .tab { padding: 13px 4px; font-size: 12.5px; } }
