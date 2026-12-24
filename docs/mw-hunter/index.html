@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0c12">
+<title>Demark MW Hunter · live</title>
+<meta name="description" content="Mid, large and mega caps with a monthly DeMark 9 in and a weekly 8 or 9 at the same time, ranked by how much of the setup is in place: the two counts, the 200-week average or 3M band, and the king node. Rebuilt after each close.">
+<link rel="icon" href="favicon.svg?v=8f6d4a9f" type="image/svg+xml">
+<link rel="stylesheet" href="css/mw.css?v=8f6d4a9f">
+</head>
+<body class="pubpage">
+<a class="skip" href="#view">Skip to the board</a>
+<header class="sitehdr">
+  <div class="topbar">
+    <a class="brand" href="../">MII Lab</a>
+    <nav class="tabs" aria-label="Live dashboards">
+      <a class="tab" href="../live/"><span class="t-long">Fear meter</span><span class="t-short">Fear</span></a>
+      <a class="tab" href="../breadth/"><span class="t-long">Breadth</span><span class="t-short">Breadth</span></a>
+      <a class="tab" href="../eagle-eye/"><span class="t-long">Eagle Eye Technicals</span><span class="t-short">Eagle</span></a>
+      <a class="tab" href="../flow/"><span class="t-long">Flow Dashboard</span><span class="t-short">Flow</span></a>
+      <a class="tab" href="../gex-hunt/"><span class="t-long">GEX Hunt</span><span class="t-short">Hunt</span></a>
+      <a class="tab" href="../index-flow/"><span class="t-long">Index Flow</span><span class="t-short">Index</span></a>
+      <a class="tab" href="../sector-rotation/"><span class="t-long">Sector Rotation</span><span class="t-short">Rotation</span></a>
+      <a class="tab" href="./" aria-current="page"><span class="t-long">Demark MW Hunter</span><span class="t-short">MW Hunter</span></a>
+      <a class="tab" href="../"><span class="t-long">All dashboards</span><span class="t-short">All</span></a>
+    </nav>
+  </div>
+</header>
+<header class="top">
+  <a class="brand" href="#hunt" aria-label="Demark MW Hunter, the hunt">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="b-m" cx="24" cy="24" r="20.5"/><circle class="b-w" cx="24" cy="24" r="13.5"/><path class="b-l" d="M1 24h14M33 24h14"/><circle class="b-c" cx="24" cy="24" r="3"/></svg>
+    <span>Demark MW Hunter</span>
+  </a>
+  <nav class="tabs" id="tabs" aria-label="Views">
+    <a href="#hunt" data-v="hunt">Hunt</a>
+    <a href="#table" data-v="table">All names</a>
+    <a href="#rules" data-v="rules">Rules</a>
+  </nav>
+  <p class="asof" id="asof">Loading</p>
+  <a class="sib" id="sib" href="#hunt" title="The same hunt one timeframe down"><b>Weekly and daily</b> board</a>
+  <div class="seg" id="cap" role="group" aria-label="Company size">
+    <button data-v="all" class="on" aria-pressed="true">All sizes</button>
+    <button data-v="mega" aria-pressed="false">Mega</button>
+    <button data-v="large" aria-pressed="false">Large</button>
+    <button data-v="mid" aria-pressed="false">Mid</button>
+  </div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Find a name" aria-label="Find a ticker or company" autocomplete="off" spellcheck="false">
+    <div class="sugg" id="sugg" hidden></div>
+  </div>
+</header>
+
+<main id="view"></main>
+<footer class="foot">
+  <p>Rebuilt after each US close. The counts, the 200-week average and the 3M band come from daily closes, the king node from each session’s option chains. Prices are shown as % moves, and king strikes are option strikes.</p>
+</footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="panel" id="panel" role="dialog" aria-label="One name" hidden></aside>
+<div class="tip" id="tip" role="status" hidden></div>
+<script src="js/core.js?v=8f6d4a9f"></script>
+<script src="js/public.js?v=8f6d4a9f"></script>
+<script src="js/zone.js?v=8f6d4a9f"></script>
+<script src="js/hunt.js?v=8f6d4a9f"></script>
+<script src="js/name.js?v=8f6d4a9f"></script>
+<script src="js/app.js?v=8f6d4a9f"></script>
+</body>
+</html>
