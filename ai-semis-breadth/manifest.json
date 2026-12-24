@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "kind": "ai-semis-breadth",
+ "generated_utc": "2026-12-24T21:47:27+00:00",
+ "state": "CLOSED",
+ "as_of": "2026-12-24",
+ "as_of_utc": "2026-12-24T21:47:13+00:00",
+ "files": {
+  "breadth.json": {
+   "sha256": "f8ef412540ac2c65b065abf73b4f544d80a4e2a8eb57dc7e7c300a387341af3c",
+   "bytes": 2983717,
+   "as_of": "2026-12-24"
+  }
+ }
+}
