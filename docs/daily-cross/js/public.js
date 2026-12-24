@@ -49,6 +49,7 @@ async function live() {}
 const tickTxt = (v) => { const p = Math.round((v - 1) * 1000) / 10; return (p > 0 ? '+' : p < 0 ? '−' : '') + Math.abs(p).toLocaleString('en-US', { maximumFractionDigits: 1 }) + '%'; };
 const priceNow = (r) => r.px;
 const pricesAt = () => dDay(M().asof) + '’s prices';
+const pullNow = (r, was) => was;
 const lvlTxt = (v) => pct(v - 1, near(v - 1));
 const nowTxt = () => 'close';
 const spyTxt = (d) => '<br>SPY’s 8 ' + sideTxt(d[5]) + ' its 21';

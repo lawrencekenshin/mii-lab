@@ -54,7 +54,7 @@ const Map1 = {
     if (!small) for (const [v, s] of [[-2000, '2'], [-1000, '1'], [-500, '½'], [500, '½'], [1000, '1'], [2000, '2']]) { g.fillStyle = '#10131c'; g.fillRect(this.X(v) - 7, this.cy - 8, 14, 16); g.fillStyle = '#76829a'; g.fillText(s, this.X(v), this.cy + 4); }
   },
   at(r, t) {
-    const g = r.m[2 * t], p = r.m[2 * t + 1];
+    const g = r.m[2 * t], q = r.m[2 * t + 1], p = t === M().ticks.length - 1 ? pullNow(r, q) : q;
     return g ? [this.X(g), this.Y(p), g, p] : null;
   },
   go(t, slow) {
@@ -72,13 +72,13 @@ const Map1 = {
     g.clearRect(0, 0, this.c.width, this.c.height);
     g.drawImage(this.b, 0, 0);
     g.setTransform(this.q, 0, 0, this.q, 0, 0);
-    const pts = this.pts = [], hot = [], also = running() && t === M().ticks.length - 1 ? t - 1 : t;
+    const end = t === M().ticks.length - 1, pts = this.pts = [], hot = [], also = running() && end ? t - 1 : t;
     const pt = (r) => {
       const b = this.at(r, t);
       if (!b) return null;
       const a = this.k < 1 && this.from !== t ? this.at(r, this.from) || b : b;
       const x = a[0] + (b[0] - a[0]) * e, y = a[1] + (b[1] - a[1]) * e, c = r.tx.find((q) => q[0] === t || q[0] === also);
-      return { r, x, y, g: b[2], p: b[3], c: c ? c[2] : 0, ct: c ? c[0] : t, next: b[2] * (b[2] + b[3]) < 0 && Math.abs(b[3]) > Math.abs(b[2]) };
+      return { r, x, y, g: b[2], p: b[3], c: c ? c[2] : 0, ct: c ? c[0] : t, next: end ? crossing(r) : b[2] * (b[2] + b[3]) < 0 };
     };
     g.globalAlpha = 0.62; g.fillStyle = '#77839b';
     for (const r of this.rows) {
