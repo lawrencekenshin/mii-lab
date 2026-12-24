@@ -184,7 +184,7 @@ const Map1 = {
     const w = $('#when');
     if (!w) return;
     const { up, dn } = this.counts(), t = S.tick, m = M(), end = t === m.ticks.length - 1, now = end || t === lastTick();
-    w.innerHTML = (running() && end ? '<b>This week so far.</b> At ' + dDay(m.asof) + '’s prices ' + up[t] + ' would cross up and ' + dn[t] + ' down. Filled dots crossed last week.' : '<b>' + (WK ? 'Week to ' : '') + dFull(m.ticks[t]) + '.</b> ' + up[t] + ' crossed up, ' + dn[t] + ' down.') + (now ? '' : ' <button class="link" id="back">Back to now</button>');
+    w.innerHTML = (running() && end ? '<b>This week so far.</b> At ' + pricesAt() + ' ' + up[t] + ' would cross up and ' + dn[t] + ' down. Filled dots crossed last week.' : '<b>' + (WK ? 'Week to ' : '') + dFull(m.ticks[t]) + '.</b> ' + up[t] + ' crossed up, ' + dn[t] + ' down.') + (now ? '' : ' <button class="link" id="back">Back to now</button>');
     if ($('#back')) $('#back').onclick = () => { this.stop(); pick(m.ticks.length - 1); };
     $$('.ticks button').forEach((b) => b.classList.toggle('on', Number(b.dataset.t) === t));
   },
