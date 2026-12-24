@@ -47,7 +47,7 @@ function renderName(N) {
   $('#panel').innerHTML = '<button class="x" aria-label="Close">×</button><header class="n-h"><h2>' + esc(N.s) + ' <span>' + esc(N.n) + '</span></h2><p>' + [N.fund ? 'Fund' : N.ind || N.sec, N.fund ? '' : sizeTxt(N)].filter(Boolean).map((x) => '<i>' + esc(x) + '</i>').join('') + '</p>' +
     '<div class="n-p">' + priceBox(N) + '</div></header>' +
     '<div class="tfs">' + two.map((tf) => stateBox(N, tf)).join('') + '</div>' +
-    '<figure class="n-c"><figcaption><div class="seg" id="tf" role="group" aria-label="Chart">' + two.map((k) => seg(k, capital(NAME[k]))).join('') + '</div><p class="ro" id="ro"></p></figcaption><div class="chart" id="chart"></div><p class="key"><span><i class="k-l e8k"></i>8 average</span><span><i class="k-l e21k"></i>21 average</span><span><i class="k-b up"></i>8 above</span><span><i class="k-b dn"></i>8 below</span><span><i class="k-l fk"></i>Flip price for the next close</span>' + (N.kg && N.kg.k ? '<span>' + crown + 'King node</span>' : '') + '</p></figure>' +
+    '<figure class="n-c"><figcaption><div class="seg" id="tf" role="group" aria-label="Chart">' + two.map((k) => seg(k, capital(NAME[k]))).join('') + '</div><p class="ro" id="ro"></p></figcaption><div class="chart" id="chart"></div><p class="key"><span><i class="k-l e8k"></i>8 average</span><span><i class="k-l e21k"></i>21 average</span><span><i class="k-b up"></i>8 above</span><span><i class="k-b dn"></i>8 below</span><span id="k-flip"><i class="k-l fk"></i>Flip price for the next close</span><span id="k-king">' + crown + 'King node</span>' + '</p></figure>' +
     '<div class="n-g"><section id="n-next"></section><section id="n-past"></section></div>';
   const P = $('#panel'), go = (tf) => { if (!N.st[tf]) return; S.tf = tf; S.more.past = false; history.replaceState(null, '', '#s=' + encodeURIComponent(N.s) + (tf === TF ? '' : '&tf=' + tf)); $$('#tf button, .tfb', P).forEach((q) => { q.classList.toggle('on', q.dataset.v === tf); q.setAttribute('aria-pressed', q.dataset.v === tf); }); fill(); };
   const fill = () => {
@@ -70,6 +70,8 @@ function chart(N) {
   for (let i = a; i < n; i++) { lo = Math.min(lo, B.l[i], B.a[i], B.b[i]); hi = Math.max(hi, B.h[i], B.a[i], B.b[i]); gm = Math.max(gm, Math.abs(B.a[i] / B.b[i] - 1)); }
   const span = hi - lo, fits = (v) => v > lo - span * 0.22 && v < hi + span * 0.22, flip = r.fp > 0 && fits(r.fp) ? r.fp : null, king = K && fits(K) ? K : null;
   for (const v of [flip, king]) if (v) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+  $('#k-flip').hidden = !flip;
+  $('#k-king').hidden = !king;
   const pad = (hi - lo) * 0.04, y = scaleY(Math.max(0, lo - pad), hi + pad, T, bot1), yg = scaleY(-gm * 1.08 || -0.01, gm * 1.08 || 0.01, top2, H - Bt), mid = yg(0), lab = [];
   let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" role="img" aria-label="' + esc(N.s) + ' ' + NAME[tf] + ' chart with the 8 and 21 averages">';
   for (const v of y.ticks(6)) if (y(v) > T + 4 && y(v) < bot1 - 2) { s += '<path class="gl" d="M' + L + ' ' + f1(y(v)) + 'H' + (W - R) + '"/>'; if (![B.c[n - 1], flip, king].some((q) => q && Math.abs(y(q) - y(v)) < 13)) s += '<text class="ax" x="' + (W - R + 8) + '" y="' + f1(y(v) + 4) + '">' + tickTxt(v) + '</text>'; }
@@ -90,7 +92,7 @@ function chart(N) {
   s += '<path class="gl mid" d="M' + L + ' ' + f1(mid) + 'H' + (W - R) + '"/><path class="gh up" d="' + up + '"/><path class="gh dn" d="' + dn + '"/>' + soft + '<text class="ax" x="' + (W - R + 8) + '" y="' + f1(mid + 4) + '">0%</text><text class="ax" x="' + (W - R + 8) + '" y="' + f1(top2 + 9) + '">' + pct(gm, gm < 0.0995 ? 1 : 0) + '</text><text class="ax gt" x="' + (L + 4) + '" y="' + f1(top2 + 10) + '">Gap, the 8 against the 21</text>';
   const end = W - R + 2;
   if (flip) { s += '<path class="fl" d="M' + f1(x(n - 1) + bw * 0.7) + ' ' + f1(y(flip)) + 'H' + end + '"/>'; lab.push({ y: y(flip), t: lvlTxt(flip), c: 'flip' }); }
-  if (king) { s += '<path class="kl" d="M' + f1(x(n - 1) - bw * 12) + ' ' + f1(y(king)) + 'H' + end + '"/>'; lab.push({ y: y(king), t: strike(N.kg.k), c: 'king' }); }
+  if (king) { const x0 = x(n - 1) - bw * 12; s += '<path class="kl" d="M' + f1(x0) + ' ' + f1(y(king)) + 'H' + end + '"/><path class="crk" transform="translate(' + f1(x0 - 15) + ' ' + f1(y(king) - 4.7) + ') scale(.78)" d="' + CROWN + '"/>'; lab.push({ y: y(king), t: strike(N.kg.k), c: 'king' }); }
   lab.push({ y: y(B.c[n - 1]), t: nowTxt(B.c[n - 1]), c: 'now' });
   s += edge(lab, W - R + 8, T + 4, bot1, 14) + '<g class="hv" hidden><path class="xh"/></g></svg>';
   host.innerHTML = s;
