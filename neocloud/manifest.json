@@ -1,0 +1,153 @@
+{
+ "schema": 2,
+ "kind": "neocloud-fear",
+ "generated_utc": "2026-12-31T21:21:18+00:00",
+ "state": "CLOSED",
+ "as_of": "2026-12-31",
+ "as_of_utc": "2026-12-31T21:21:18+00:00",
+ "files": {
+  "neocloud.json": {
+   "sha256": "00ad532e93534bc1be0dd27521ca4193d68dacac6d83d441cba9c6445940191b",
+   "bytes": 381064,
+   "as_of": "2026-12-31"
+  }
+ },
+ "stocks": {
+  "version": "82604c7ea16527dd",
+  "dir": "stocks/",
+  "files": {
+   "ABTC": {
+    "sha256": "31ee4907463dec8b30c9abea6f84623d10e7a39fbfd2d00923c6d9f2e1e601ce",
+    "bytes": 12299
+   },
+   "AIRJ": {
+    "sha256": "8297424e4fa64fcc6aaeb15013a444576c5bb522479e6bcc0648dc601d5f2245",
+    "bytes": 25099
+   },
+   "APLD": {
+    "sha256": "427f5546ffbe5478ec86708c15d3ec688e14857621fadf93da7e5069010bd5da",
+    "bytes": 41494
+   },
+   "BRUN": {
+    "sha256": "31d628c5deb2e52c7cbf29c263f8f417088ad96742b72f008e1e9e51ee755f8c",
+    "bytes": 6676
+   },
+   "BTDR": {
+    "sha256": "66b8aea9d68eeb4f7d3377d5c831624e6bef11f8df0941212d390601ba074e49",
+    "bytes": 33285
+   },
+   "CAN": {
+    "sha256": "579401813f5fdd017621bce19390f9a7218f8119140aed1381fcee71d31975dc",
+    "bytes": 55685
+   },
+   "CANG": {
+    "sha256": "5040af435e75064ad692e33f84d8ea0370e0bb13a54280cc0dc229fb70d22301",
+    "bytes": 19448
+   },
+   "CHRN": {
+    "sha256": "73e26b7dd9e6d078395cce950c5f3f3fb868ce4cc279188ef373cbbadd1fd79b",
+    "bytes": 9390
+   },
+   "CIFR": {
+    "sha256": "ec6aa145cd6b5c46b6aea00f910726f94fc0dda3829a07c663e01f04a2e97a2a",
+    "bytes": 47040
+   },
+   "CLSK": {
+    "sha256": "43288059e94c93cc352bf2c2a7b41b048d00758c62d0d46edb882b62ce55ae68",
+    "bytes": 55814
+   },
+   "CORZ": {
+    "sha256": "8c7dddb8adce61c094da62584b8c8d272472370a1bd8d5d2e17b8ba8bc9beac4",
+    "bytes": 26231
+   },
+   "CRWV": {
+    "sha256": "dade85d665f4849a50eae9fa64121feba9b0bdf9d1a63feefd7391805b5fb894",
+    "bytes": 16531
+   },
+   "DGXX": {
+    "sha256": "3b911d23ea06742423780c5224e54792446fbafd463a7de12b7ccd0a22d4ce76",
+    "bytes": 52409
+   },
+   "FUFU": {
+    "sha256": "aefe8b4333d7d515bbc2a42958f8072b04f84aa2f588663b91993c9f81ae2173",
+    "bytes": 25219
+   },
+   "GLXY": {
+    "sha256": "8c78383b5a0692f11481ab3f26bbde4476689a0641fdd44319491f1ba72d7bcf",
+    "bytes": 14683
+   },
+   "HIVE": {
+    "sha256": "a602e54fd610e806922f4564072cd4dc27ef256de58a4ca83450805a3eeac79b",
+    "bytes": 55351
+   },
+   "HUT": {
+    "sha256": "0c60f79209dda3112cbc174831444b006bf2789b30255ffd94679733b6ea3fcd",
+    "bytes": 55473
+   },
+   "IREN": {
+    "sha256": "4f3a2e5776740bbe6195cfd5b9a6cc4e503c216d6ee3514e8ea213ea0b1fe05b",
+    "bytes": 45457
+   },
+   "KEEL": {
+    "sha256": "272a1ed094797a3973d61f2e98ef60af3b5978dcc576c006643d859c5fea3114",
+    "bytes": 55067
+   },
+   "MARA": {
+    "sha256": "b5cc12e1f63a68b3fb281253484b50951d8d9eeabc1e54529e63949dd369dc5b",
+    "bytes": 56048
+   },
+   "NBIS": {
+    "sha256": "c12e9caac3e66d41d2a2d32a1f5dbcd0f6761eddbd6104496de649f5b5c4d4a5",
+    "bytes": 20059
+   },
+   "NCLD": {
+    "sha256": "2fde4656a1ab24c3de12be396b8e2871234303403dc5b6397a3f2bd01d2b19e1",
+    "bytes": 4145
+   },
+   "NVDA": {
+    "sha256": "5b16d69262d0671113d5114157c0f3fe5e2f59d194804f1d1ff78675dd6ead4e",
+    "bytes": 55869
+   },
+   "ORCL": {
+    "sha256": "b96ebf28779dc7403d6694cd7738958197bc97d37fd944323c2680707f897da3",
+    "bytes": 56631
+   },
+   "RIOT": {
+    "sha256": "449a047ba0e2fae9daa9119e1334ab2e9c4ead0b620c92735a9e60b546930508",
+    "bytes": 55770
+   },
+   "RUM": {
+    "sha256": "c21a7b43c1f22b5b3db1205331d065177eed690ce1c9971ba27aca040eb6e818",
+    "bytes": 37922
+   },
+   "SHAZ": {
+    "sha256": "1bf675a46633352440f75461608ad513d4506fc3e59b0a93d5494737241516a4",
+    "bytes": 8332
+   },
+   "SLNH": {
+    "sha256": "da867ecd30e363b06d6572a64d0c5a2af6d79a34fb8c8b638892727e027fafe1",
+    "bytes": 56341
+   },
+   "TSM": {
+    "sha256": "04fea8dafdf84b7fc317dc45967948d53a1b17b79c36136e2377b06c7a4b2983",
+    "bytes": 56572
+   },
+   "WGMI": {
+    "sha256": "2cc4b3ba4c7f21424f1ef09cc8b25f93238e520308aed669de6fc5b44589ab78",
+    "bytes": 43871
+   },
+   "WULF": {
+    "sha256": "eae59ee7d0be5e09082c072e8f51d7b14943aff3be10231c191790a81897fdd9",
+    "bytes": 44413
+   },
+   "WYFI": {
+    "sha256": "0daf44149df0ad44e412b2eb59c3aaff7f7aadd09d08228f1924eaecffa2df53",
+    "bytes": 12780
+   },
+   "XYZ": {
+    "sha256": "129a4793db50f663b13087494c9de65a71437d9d26d953ed4238b13bd83b65c8",
+    "bytes": 56387
+   }
+  }
+ }
+}
