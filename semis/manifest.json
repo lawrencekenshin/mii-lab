@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated_at": 1798843606,
+ "generated_utc": "2027-01-01T22:46:46+00:00",
+ "state": "CLOSED",
+ "as_of": "2026-12-31",
+ "kind": "close",
+ "files": {
+  "semis.json": {
+   "sha256": "28af6ecd410345c7592cab54dd04d681ad73fe08a4ead7f378b74cede63a4a5f",
+   "bytes": 246481,
+   "as_of": "2026-12-31"
+  }
+ }
+}
