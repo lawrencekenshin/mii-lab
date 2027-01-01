@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "generated_at": 1798840108,
+ "generated_utc": "2027-01-01T21:48:28+00:00",
+ "state": "CLOSED",
+ "as_of": "2026-12-31",
+ "as_of_utc": "2027-01-01T21:48:28+00:00",
+ "files": {
+  "fear.json": {
+   "sha256": "521f69126d461dee352880f2323ab6c52c38f4cb1823217f6da4060dd479849d",
+   "bytes": 225716,
+   "as_of": "2026-12-31"
+  },
+  "breadth.json": {
+   "sha256": "548c02f0c69ca702ef30074d5a4c119417d8dc969c6eca4df4e3ed8b3a177989",
+   "bytes": 431601,
+   "as_of": "2026-12-31",
+   "generated_at": 1798840108,
+   "state": "CLOSED"
+  },
+  "vix.json": {
+   "sha256": "c116b1a7d0696da1d4b8cb34782f19bb7c6f0cc08df6b22e5a9af29b4892092f",
+   "bytes": 51227,
+   "as_of": "2026-12-31",
+   "generated_at": 1798840108,
+   "state": "CLOSED"
+  }
+ }
+}
